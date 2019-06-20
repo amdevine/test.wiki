@@ -1,6 +1,6 @@
 ## Upcoming Brown Bags
 
-Here is the current schedule for talks. If you would like to present a ~10 minute talk, please add your name and your topic. (To edit this page, you need to be signed-in to GitHub.)
+Here is the current schedule for talks. If you would like to present a ~10 minute talk, please add your name and your topic. (To edit this page, you need to be signed in to GitHub.)
 
 | Month | Date | Presenter | Topic |
 | --- | --- | --- | --- |
@@ -32,5 +32,3 @@ The following is a list of ideas for future brown bag topics. Feel free to claim
 - Python: Retrieving data from APIs/webservices with Requests
 - R: Creating reports with rmarkdown and knitr
 - GitHub: Markdown, Wikis, Gists, and Pages
-				
-
