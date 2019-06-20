@@ -5,7 +5,7 @@ Here is the current schedule for talks. If you would like to present a ~10 minut
 | Month | Date | Presenter | Topic |
 | --- | --- | --- | --- |
 | July 2019 | 2019-07-25 | Amanda Devine | R: Creating a basic web app with RStudio Shiny |
-| August 2019 | 2019-08-22 | Amanda Devine | Host a static website on GitHub |
+| August 2019 | 2019-08-22 | *open* | *open* |
 | September 2019 | 2019-09-26 | *open* | *open* |
 | October 2019 | 2019-10-24 | *open* | *open* |   
 | November 2019 | 2019-11-21 | *open* | *open* |
