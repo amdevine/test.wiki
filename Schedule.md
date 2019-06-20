@@ -1,6 +1,6 @@
 ## Upcoming Brown Bags
 
-Here is the current schedule for talks. If you would like to present a ~10 minute talk, please add your name and your topic!
+Here is the current schedule for talks. If you would like to present a ~10 minute talk, please add your name and your topic. (To edit this page, you need to be signed-in to GitHub.)
 
 | Month | Date | Presenter | Topic |
 | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Here is the current schedule for talks. If you would like to present a ~10 minut
 
 ## Future Topics
 
-The following is a list of ideas for future brown bag topics. Feel free to claim one of these, or feel free to add your own ideas to the list!
+The following is a list of ideas for future brown bag topics. Feel free to claim one of these, or feel free to add your own ideas to the list.
 
 - OpenRefine: Filtering data with regular expressions
 - OpenRefine: Editing data with GREL expressions
