@@ -31,5 +31,6 @@ The following is a list of ideas for future brown bag topics. Feel free to claim
 - OpenRefine: Editing data with GREL expressions
 - Python: Retrieving data from APIs/webservices with Requests
 - R: Creating reports with rmarkdown and knitr
+- GitHub: Markdown, Wikis, Gists, and Pages
 				
 
